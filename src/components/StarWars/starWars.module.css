@@ -1,0 +1,19 @@
+.jap_main_pic{
+    float: right;
+    width: 50vw;
+}
+.swContainer{
+    margin: 0 10px;
+    line-height: 1.2rem;
+    font-size: 1.2rem;
+}
+.par{
+    margin-top: 10px;
+}
+.galContainer{
+    display: flex;
+}
+.imgSwGal{
+    width: calc(100% / 3 - 10px);
+    margin-right: 5px;
+}
